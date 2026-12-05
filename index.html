@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkillNest Computer Academy | Learn Today, Lead Tomorrow</title>
+    <meta
+      name="description"
+      content="Build practical computer and career skills at SkillNest Computer Academy. Learn today, lead tomorrow."
+    >
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+        }
+      } catch (error) {
+        // The site can still load when browser storage is unavailable.
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    >
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    >
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__backdrop" aria-hidden="true">
+          <span class="hero__blob hero__blob--indigo"></span>
+          <span class="hero__blob hero__blob--pink"></span>
+          <span class="hero__blob hero__blob--cyan"></span>
+        </div>
+        <div class="container hero__container">
+          <div class="row align-items-center g-4 g-lg-5 hero__row">
+            <div class="col-lg-6 hero__copy" data-aos="fade-right">
+              <div class="hero__admissions">
+                <span class="hero__admissions-dot" aria-hidden="true"></span>
+                Admissions Open 2026
+              </div>
+              <h1 id="hero-title" class="hero__title">
+                Learn <span class="hero__word-wrap"><span class="hero__word gradient-text" data-typewriter aria-hidden="true">Python</span></span><br>
+                Today, Lead Tomorrow
+              </h1>
+              <p class="hero__description">
+                Turn your curiosity into career-ready skills. Learn from expert
+                mentors with practical classes built around your future.
+              </p>
+              <div class="hero__actions">
+                <a class="btn-brand" href="courses.html">Explore Courses</a>
+                <a class="hero__demo-button" href="contact.html">Book Free Demo</a>
+              </div>
+              <div class="hero__trust">
+                <div class="hero__stats" aria-label="SkillNest highlights">
+                  <div class="hero__stat">
+                    <strong>5000+</strong>
+                    <span>Students</span>
+                  </div>
+                  <div class="hero__stat">
+                    <strong>25+</strong>
+                    <span>Courses</span>
+                  </div>
+                  <div class="hero__stat">
+                    <strong>10+</strong>
+                    <span>Years</span>
+                  </div>
+                </div>
+                <div class="hero__student-rating">
+                  <div class="hero__avatars" aria-hidden="true">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="">
+                    <img src="https://i.pravatar.cc/150?img=32" alt="">
+                    <img src="https://i.pravatar.cc/150?img=47" alt="">
+                    <img src="https://i.pravatar.cc/150?img=5" alt="">
+                    <img src="https://i.pravatar.cc/150?img=60" alt="">
+                  </div>
+                  <p><span class="hero__rating-stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by students</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 hero__visual" data-aos="fade-left" data-hero-parallax>
+              <div class="hero__image-frame" data-parallax-layer="image">
+                <img
+                  class="hero__image"
+                  src="https://picsum.photos/seed/classroom/800/600"
+                  alt="Students learning together in a bright computer classroom"
+                  width="800"
+                  height="600"
+                >
+              </div>
+              <div class="hero__floating-card hero__floating-card--classes glass" data-parallax-layer="classes">
+                <span class="hero__floating-icon hero__floating-icon--pink" aria-hidden="true">
+                  <i class="bi bi-camera-video-fill"></i>
+                </span>
+                <span><strong>Live Classes</strong><small>Every Day</small></span>
+              </div>
+              <div class="hero__floating-card hero__floating-card--certificate glass" data-parallax-layer="certificate">
+                <span class="hero__floating-icon hero__floating-icon--cyan" aria-hidden="true">
+                  <i class="bi bi-patch-check-fill"></i>
+                </span>
+                <span><strong>Certificate</strong><small>on Completion</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="hero__scroll" href="#site-footer" aria-label="Scroll down">
+          <span class="hero__scroll-mouse" aria-hidden="true"><span></span></span>
+          <span>Scroll down</span>
+        </a>
+      </section>
+
+      <section class="why-section section-padding" aria-labelledby="why-title">
+        <div class="container">
+          <div class="why-section__heading">
+            <h2 id="why-title" class="section-title">
+              Why Choose <span class="gradient-text">SkillNest</span>
+            </h2>
+            <p>Practical learning, personal guidance, and the confidence to take your next step.</p>
+          </div>
+          <div class="row g-4 why-section__grid">
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--indigo" aria-hidden="true">
+                  <i class="bi bi-person-workspace"></i>
+                </span>
+                <h3>Expert Trainers</h3>
+                <p>Learn from experienced mentors who make new skills clear and approachable.</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--pink" aria-hidden="true">
+                  <i class="bi bi-kanban"></i>
+                </span>
+                <h3>Practical Projects</h3>
+                <p>Put every lesson to work with hands-on projects inspired by real tasks.</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--cyan" aria-hidden="true">
+                  <i class="bi bi-award-fill"></i>
+                </span>
+                <h3>Certificate on Completion</h3>
+                <p>Celebrate your progress with a certificate when you complete your course.</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--amber" aria-hidden="true">
+                  <i class="bi bi-calendar2-week"></i>
+                </span>
+                <h3>Flexible Batches</h3>
+                <p>Choose a batch that fits your routine, whether you study or work.</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--green" aria-hidden="true">
+                  <i class="bi bi-briefcase-fill"></i>
+                </span>
+                <h3>Placement Assistance</h3>
+                <p>Get guidance with your resume, interview preparation, and job search.</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+              <article class="why-card tilt">
+                <span class="why-card__icon why-card__icon--violet" aria-hidden="true">
+                  <i class="bi bi-people-fill"></i>
+                </span>
+                <h3>Small Batch Size</h3>
+                <p>Learn in a focused group where trainers have time for your questions.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-courses section-padding" aria-labelledby="courses-title">
+        <div class="container">
+          <div class="popular-courses__heading">
+            <h2 id="courses-title" class="section-title">Popular Courses</h2>
+            <p>Explore practical, career-focused courses designed to help you grow.</p>
+          </div>
+          <div class="row g-4 popular-courses__grid">
+            <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+              <article class="popular-course tilt">
+                <div class="popular-course__media">
+                  <img
+                    src="https://picsum.photos/seed/python-programming/800/600"
+                    alt="Python programming course"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  >
+                  <span class="popular-course__category glass">Programming</span>
+                  <span class="popular-course__ribbon popular-course__ribbon--bestseller">Bestseller</span>
+                  <span class="popular-course__image-shade" aria-hidden="true"></span>
+                </div>
+                <div class="popular-course__body">
+                  <h3>Python Programming</h3>
+                  <div class="popular-course__details">
+                    <span><i class="bi bi-clock" aria-hidden="true"></i> 3 months</span>
+                    <span><i class="bi bi-bar-chart" aria-hidden="true"></i> Beginner</span>
+                  </div>
+                  <div class="popular-course__meta">
+                    <strong class="gradient-text">₹7,500</strong>
+                    <span class="popular-course__rating" aria-label="Rated 4.9 out of 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i> 4.9
+                    </span>
+                  </div>
+                  <a class="popular-course__button" href="courses.html">
+                    View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+              <article class="popular-course tilt">
+                <div class="popular-course__media">
+                  <img
+                    src="https://picsum.photos/seed/web-design/800/600"
+                    alt="Web design course"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  >
+                  <span class="popular-course__category glass">Web Development</span>
+                  <span class="popular-course__ribbon popular-course__ribbon--new">New</span>
+                  <span class="popular-course__image-shade" aria-hidden="true"></span>
+                </div>
+                <div class="popular-course__body">
+                  <h3>Web Design (HTML CSS JS)</h3>
+                  <div class="popular-course__details">
+                    <span><i class="bi bi-clock" aria-hidden="true"></i> 3 months</span>
+                    <span><i class="bi bi-bar-chart" aria-hidden="true"></i> Beginner</span>
+                  </div>
+                  <div class="popular-course__meta">
+                    <strong class="gradient-text">₹8,500</strong>
+                    <span class="popular-course__rating" aria-label="Rated 4.8 out of 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i> 4.8
+                    </span>
+                  </div>
+                  <a class="popular-course__button" href="courses.html">
+                    View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+              <article class="popular-course tilt">
+                <div class="popular-course__media">
+                  <img
+                    src="https://picsum.photos/seed/tally-prime/800/600"
+                    alt="Tally Prime with GST course"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  >
+                  <span class="popular-course__category glass">Accounting</span>
+                  <span class="popular-course__image-shade" aria-hidden="true"></span>
+                </div>
+                <div class="popular-course__body">
+                  <h3>Tally Prime with GST</h3>
+                  <div class="popular-course__details">
+                    <span><i class="bi bi-clock" aria-hidden="true"></i> 2 months</span>
+                    <span><i class="bi bi-bar-chart" aria-hidden="true"></i> Beginner–Intermediate</span>
+                  </div>
+                  <div class="popular-course__meta">
+                    <strong class="gradient-text">₹5,500</strong>
+                    <span class="popular-course__rating" aria-label="Rated 4.9 out of 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i> 4.9
+                    </span>
+                  </div>
+                  <a class="popular-course__button" href="courses.html">
+                    View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+              <article class="popular-course tilt">
+                <div class="popular-course__media">
+                  <img
+                    src="https://picsum.photos/seed/ai-tools/800/600"
+                    alt="AI tools for productivity course"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                  >
+                  <span class="popular-course__category glass">AI &amp; Productivity</span>
+                  <span class="popular-course__image-shade" aria-hidden="true"></span>
+                </div>
+                <div class="popular-course__body">
+                  <h3>AI Tools for Everyone</h3>
+                  <div class="popular-course__details">
+                    <span><i class="bi bi-clock" aria-hidden="true"></i> 1 month</span>
+                    <span><i class="bi bi-bar-chart" aria-hidden="true"></i> Beginner</span>
+                  </div>
+                  <div class="popular-course__meta">
+                    <strong class="gradient-text">₹2,500</strong>
+                    <span class="popular-course__rating" aria-label="Rated 5 out of 5">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i> 5.0
+                    </span>
+                  </div>
+                  <a class="popular-course__button" href="courses.html">
+                    View Details <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="popular-courses__more">
+            <a class="btn-brand" href="courses.html">
+              View All Courses <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skillnest-stats" class="stats-band" aria-label="SkillNest in numbers">
+        <div class="container">
+          <div class="row g-3 g-lg-4">
+            <div class="col-6 col-lg-3">
+              <article class="stats-card glass">
+                <span class="stats-card__icon" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+                <strong class="stats-card__number" data-counter-target="5000" data-counter-suffix="+">0</strong>
+                <span class="stats-card__label">Students Trained</span>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="stats-card glass">
+                <span class="stats-card__icon" aria-hidden="true"><i class="bi bi-journals"></i></span>
+                <strong class="stats-card__number" data-counter-target="25" data-counter-suffix="+">0</strong>
+                <span class="stats-card__label">Courses</span>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="stats-card glass">
+                <span class="stats-card__icon" aria-hidden="true"><i class="bi bi-person-video3"></i></span>
+                <strong class="stats-card__number" data-counter-target="15">0</strong>
+                <span class="stats-card__label">Expert Trainers</span>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="stats-card glass">
+                <span class="stats-card__icon" aria-hidden="true"><i class="bi bi-emoji-smile-fill"></i></span>
+                <strong class="stats-card__number" data-counter-target="95" data-counter-suffix="%">0</strong>
+                <span class="stats-card__label">Satisfaction</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-marquee" aria-label="Skills taught at SkillNest">
+        <div class="container">
+          <p class="skills-marquee__label">Skills you'll learn</p>
+        </div>
+        <div class="skills-marquee__viewport">
+          <div class="skills-marquee__track">
+            <ul class="skills-marquee__group">
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-html" aria-hidden="true"></i> HTML</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-css" aria-hidden="true"></i> CSS</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-js" aria-hidden="true"></i> JavaScript</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-py" aria-hidden="true"></i> Python</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-file-earmark-spreadsheet" aria-hidden="true"></i> Excel</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-calculator" aria-hidden="true"></i> Tally</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-palette" aria-hidden="true"></i> Canva</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-brush" aria-hidden="true"></i> Photoshop</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-chat-left-dots" aria-hidden="true"></i> ChatGPT</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-graph-up" aria-hidden="true"></i> SEO</span></li>
+            </ul>
+            <ul class="skills-marquee__group" aria-hidden="true">
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-html"></i> HTML</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-css"></i> CSS</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-js"></i> JavaScript</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-filetype-py"></i> Python</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-file-earmark-spreadsheet"></i> Excel</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-calculator"></i> Tally</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-palette"></i> Canva</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-brush"></i> Photoshop</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-chat-left-dots"></i> ChatGPT</span></li>
+              <li><span class="skills-marquee__pill"><i class="bi bi-graph-up"></i> SEO</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials section-padding" aria-labelledby="testimonials-title">
+        <div class="testimonials__backdrop" aria-hidden="true">
+          <span class="testimonials__blob testimonials__blob--one"></span>
+          <span class="testimonials__blob testimonials__blob--two"></span>
+        </div>
+        <div class="container position-relative">
+          <div class="testimonials__heading">
+            <span class="testimonials__eyebrow">Student stories</span>
+            <h2 id="testimonials-title" class="section-title">What Our Students Say</h2>
+            <p>Real skills, supportive mentors, and progress worth sharing.</p>
+          </div>
+          <div
+            id="skillnestTestimonials"
+            class="carousel slide testimonials__carousel"
+            data-bs-ride="carousel"
+            data-bs-interval="5000"
+            data-bs-pause="false"
+            aria-label="Student testimonials"
+          >
+            <div class="carousel-indicators testimonials__indicators">
+              <button type="button" data-bs-target="#skillnestTestimonials" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Show testimonial 1"></button>
+              <button type="button" data-bs-target="#skillnestTestimonials" data-bs-slide-to="1" aria-label="Show testimonial 2"></button>
+              <button type="button" data-bs-target="#skillnestTestimonials" data-bs-slide-to="2" aria-label="Show testimonial 3"></button>
+              <button type="button" data-bs-target="#skillnestTestimonials" data-bs-slide-to="3" aria-label="Show testimonial 4"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <article class="testimonial-card glass">
+                  <i class="bi bi-quote testimonial-card__quote-mark" aria-hidden="true"></i>
+                  <div class="testimonial-card__person">
+                    <span class="testimonial-card__avatar-ring">
+                      <img src="https://i.pravatar.cc/150?img=12" alt="Riya Patel" width="72" height="72" loading="lazy">
+                    </span>
+                    <div>
+                      <h3>Riya Patel</h3>
+                      <p>Python Programming</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                    <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>“The practical Python classes helped me build confidence and create my first project from scratch.”</blockquote>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="testimonial-card glass">
+                  <i class="bi bi-quote testimonial-card__quote-mark" aria-hidden="true"></i>
+                  <div class="testimonial-card__person">
+                    <span class="testimonial-card__avatar-ring">
+                      <img src="https://i.pravatar.cc/150?img=33" alt="Aarav Shah" width="72" height="72" loading="lazy">
+                    </span>
+                    <div>
+                      <h3>Aarav Shah</h3>
+                      <p>Web Design</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                    <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>“The trainers made web design easy to understand. I now have a portfolio site I built myself.”</blockquote>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="testimonial-card glass">
+                  <i class="bi bi-quote testimonial-card__quote-mark" aria-hidden="true"></i>
+                  <div class="testimonial-card__person">
+                    <span class="testimonial-card__avatar-ring">
+                      <img src="https://i.pravatar.cc/150?img=47" alt="Neha Desai" width="72" height="72" loading="lazy">
+                    </span>
+                    <div>
+                      <h3>Neha Desai</h3>
+                      <p>Tally Prime with GST</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                    <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>“The examples felt relevant to real work, and I could ask questions whenever I needed help.”</blockquote>
+                </article>
+              </div>
+              <div class="carousel-item">
+                <article class="testimonial-card glass">
+                  <i class="bi bi-quote testimonial-card__quote-mark" aria-hidden="true"></i>
+                  <div class="testimonial-card__person">
+                    <span class="testimonial-card__avatar-ring">
+                      <img src="https://i.pravatar.cc/150?img=60" alt="Dev Mehta" width="72" height="72" loading="lazy">
+                    </span>
+                    <div>
+                      <h3>Dev Mehta</h3>
+                      <p>AI Tools for Everyone</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                    <i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>“I discovered simple ways to use AI tools in my daily work. The course was clear and hands-on.”</blockquote>
+                </article>
+              </div>
+            </div>
+            <button class="testimonials__control testimonials__control--previous" type="button" data-bs-target="#skillnestTestimonials" data-bs-slide="prev" aria-label="Previous testimonial">
+              <i class="bi bi-arrow-left" aria-hidden="true"></i>
+            </button>
+            <button class="testimonials__control testimonials__control--next" type="button" data-bs-target="#skillnestTestimonials" data-bs-slide="next" aria-label="Next testimonial">
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-cta section-padding" aria-labelledby="home-cta-title">
+        <div class="container">
+          <div class="home-cta__card">
+            <span class="home-cta__circle home-cta__circle--one" aria-hidden="true"></span>
+            <span class="home-cta__circle home-cta__circle--two" aria-hidden="true"></span>
+            <div class="home-cta__content">
+              <h2 id="home-cta-title">Ready to start your tech career?</h2>
+              <p>Take the first step today. Find a course that fits your goals and learn with SkillNest.</p>
+              <div class="home-cta__actions">
+                <a class="home-cta__enroll" href="contact.html">Enroll Now</a>
+                <a class="home-cta__call" href="tel:+919876543210">
+                  <i class="bi bi-telephone-fill" aria-hidden="true"></i> Call Us
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
